@@ -13,3 +13,4 @@ Task 2.2: Write Use case diagram to represent the above system.
 ![](https://user-images.githubusercontent.com/42733513/47159547-bc2d8180-d30b-11e8-8637-96bc15a7a3c4.png)
 Task 2.4: Complete the morphological chart by exploring the other alternative means of achieving the functions. (You are allowed to use internet to explore means)
 https://user-images.githubusercontent.com/42733513/47159690-0b73b200-d30c-11e8-8d89-92b2428f1e23.png
+![](https://user-images.githubusercontent.com/42733513/47159833-4bd33000-d30c-11e8-95c5-f4b5f7dd2539.png)
