@@ -11,5 +11,5 @@ Task 2.2: Write Use case diagram to represent the above system.
 ![](https://user-images.githubusercontent.com/42733513/47159388-648f1600-d30b-11e8-8534-45384009b99e.png)
 2.3 Write the glass box representation of the system in terms of functional blocks (represent material, energy and data interactions with different colours)
 ![](https://user-images.githubusercontent.com/42733513/47159547-bc2d8180-d30b-11e8-8637-96bc15a7a3c4.png)
-
+Task 2.4: Complete the morphological chart by exploring the other alternative means of achieving the functions. (You are allowed to use internet to explore means)
 
