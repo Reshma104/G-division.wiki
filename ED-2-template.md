@@ -1,1 +1,12 @@
 Welcome to the G-division wiki!
+Phase2: Conceptual Design
+
+Task 2.1: For the chosen need statement, write the problem definition
+
+|Design a robotic feeding arm for disabled people that is safe to handle,  efficient and must have firm and stable base .The cost   should not exceed more than Rs.5000/-, should weigh around 2 to 5kgs and minimum height  should be 1 to 1.5 ft. It  should sense the user , feed the user and should rotate 360degree.” |
+|--|
+Task 2.2: Write Use case diagram to represent the above system.
+
+
+
+
